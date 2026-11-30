@@ -93,4 +93,4 @@ If you have any questions, concerns, or requests regarding this Privacy Policy o
 
 **Collider Studio**
 
-Email: deondre.j.garcia@gmail.com
+Email: colliderstudioapp@gmail.com
