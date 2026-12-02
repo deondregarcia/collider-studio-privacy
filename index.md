@@ -1,96 +1,107 @@
 # Privacy Policy for Collider Studio
 
-**Effective Date:** November 29, 2026
+**Effective Date:** December 2, 2026
 
-Collider Studio respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how Collider Studio ("the App") accesses, uses, and handles information when you use the App.
+Collider Studio ("the App") is developed by Deondre Garcia ("we", "us"). This policy explains how information is handled when you use the App or contact support.
 
-## 1. Information We Collect
+This update covers RevenueCat subscription management and basic PostHog analytics planned for the next app version. PostHog collection begins only in versions that include and enable that integration; publishing this policy does not add analytics to older versions.
 
-Collider Studio is designed to operate locally on your device. The App does not collect, transmit, or store your personal information on developer-operated servers.
+## 1. Information We Handle
 
-The App does not require you to create an account or provide personal information to access its features.
+The App does not require a Collider Studio account. Photo and video editing takes place locally on your device. Subscription services and, in versions that include it, product analytics send limited information to service providers as described below.
 
-We do not use third-party analytics, advertising services, or tracking technologies within the App.
+Generated customer and analytics identifiers distinguish an app installation or customer without requiring your name or email. These identifiers and associated records are not necessarily fully anonymous.
 
-## 2. Photos and Videos
+We do not sell personal information, display third-party advertisements, or use these services to track you across other companies' apps or websites for targeted advertising.
 
-Collider Studio allows you to import photos and videos to create, edit, and export visual compositions.
+## 2. Photos, Videos, and Saved Projects
 
-- The App accesses photos and videos that you select or grant permission to access.
-- Photo and video processing takes place locally on your device.
-- Your photos, videos, and creative compositions are not uploaded to our servers.
-- We do not collect, sell, or share your media with third parties.
+- The App accesses photos and videos you select or permit it to access.
+- Importing, editing, rendering, and exporting your compositions take place on your device.
+- Your media and composition content are not uploaded to RevenueCat or PostHog.
+- Saved projects contain local scene settings and references to assets in your Photos library. The App may also keep preferences, cached resources, and temporary processing files locally.
+- Exported photos and videos are saved to your photo library with your permission.
 
-You may manage or revoke photo library permissions at any time through your device's Settings.
+You can change Photos access in your device's Settings. Restricting access or deleting an original asset can prevent a saved project from reopening its media. Apple services such as iCloud Photos and device backups operate according to your Apple settings and Apple's policies.
 
-## 3. Local Data Storage
+## 3. Purchases and RevenueCat
 
-The App may store information locally on your device to support its functionality, including application preferences, composition settings, imported media, and temporary processing files.
+Apple processes App Store payments. We do not receive your payment card number or bank account details.
 
-This information is used solely to provide the App's features and functionality.
+We use RevenueCat to validate purchases, determine Collider Pro subscription status, restore purchases, provide subscription management, prevent purchase fraud, and understand subscription activity.
 
-## 4. Purchases and Subscriptions
+RevenueCat processes a generated app user ID, purchase and transaction records, subscription product identifiers, purchase and expiration dates, renewal or cancellation status, and entitlement status. Requests also include technical context such as app/SDK and operating-system versions and store information. Network requests expose an IP address to the receiving service; RevenueCat may derive a country from it.
 
-Collider Studio may offer paid features through in-app purchases and subscriptions.
+The App currently lets RevenueCat generate its customer ID rather than supplying a name, email address, or Collider account ID. Subscription records may remain available after you uninstall the App so purchases can be restored and records maintained.
 
-All payment transactions are processed by Apple through the App Store. We do not receive or store your payment card details or billing information.
+See [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy-policy) and [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
-The App may access purchase and subscription status through Apple's StoreKit framework to determine eligibility for premium features.
+## 4. Product Analytics with PostHog
 
-Apple's handling of personal and payment information is governed by its own Privacy Policy, available at:
+In the upcoming version that introduces analytics, we will use PostHog to understand feature usage and improve the App.
 
-https://www.apple.com/legal/privacy/
+Basic analytics may include:
 
-## 5. Third-Party Services and Data Sharing
+- App launches, sessions, screens visited, and interactions with features, such as choosing a preset, using editing controls, or completing an export.
+- Event times and non-content properties describing an action, such as a preset identifier or whether an action completed.
+- A generated analytics identifier and session identifiers.
+- App version, operating-system version, device model, language, and related technical context.
+- IP address information received with network requests and approximate location inferred from it where GeoIP enrichment is enabled.
 
-Collider Studio does not sell, rent, or share personal information with third parties for advertising, marketing, or analytics purposes.
+Analytics describe how features are used, rather than the contents of your photos, videos, or saved compositions. We do not send your media, Photos asset identifiers, project names, or other user-entered content as analytics properties.
 
-The App uses Apple platform services to provide certain functionality, including purchase processing and access to device features. These services are subject to Apple's applicable privacy and security policies.
+The planned integration uses basic product analytics only: no session replay or screen recordings, and no PostHog crash-reporting integration. It is not used for targeted advertising. We will update this policy before introducing materially different collection.
 
-Any future third-party services involving the collection or sharing of personal information will be disclosed in an updated version of this Privacy Policy and will be required to provide appropriate privacy protections.
+See [PostHog's Privacy Policy](https://posthog.com/privacy). Data handling also depends on the service settings and agreements applicable to our use of PostHog.
 
-## 6. Data Retention and Deletion
+## 5. Support Communications
 
-Because Collider Studio does not maintain server-side user accounts or store personal information on developer-operated servers, there is no remotely stored application data for us to retain or delete.
+If you email us, we receive your email address, any name you provide, your message, and any attachments you choose to send. We use this information to respond, troubleshoot issues, and handle privacy requests. Our email provider processes these communications.
 
-You may remove locally stored application data by deleting the App from your device.
+Please avoid sending private media, passwords, payment card details, or unrelated personal information. Screenshots and diagnostic details are optional; redact sensitive information before sending them.
 
-Photos, videos, and exported compositions saved to your photo library or other storage locations remain under your control and may be deleted separately.
+## 6. Sharing and Processing Locations
 
-Information voluntarily provided through support communications is retained only as reasonably necessary to respond to inquiries, resolve issues, or comply with applicable legal obligations.
+We use Apple for purchases and platform services, RevenueCat for subscriptions, PostHog for the analytics described above, and an email provider for support. These providers process the information needed for their respective services under applicable agreements and policies.
 
-## 7. Children's Privacy
+Information processed by providers may be stored or processed outside your country, including in the United States. Where applicable law requires safeguards for international transfers, those safeguards must apply to the processing.
 
-Collider Studio is a general-audience creative application and is not specifically directed toward children.
+We may also disclose information when legally required or as necessary to address fraud, security incidents, or protect legal rights.
 
-The App does not knowingly collect personal information from children under the age of 13.
+## 7. Retention and Deletion
 
-If you believe that a child has provided personal information to us, please contact us so that we can take appropriate action.
+Local projects and preferences remain on your device until removed. Deleting the App removes its local app data, but does not delete media saved in Photos, copies in backups, or information already processed by service providers.
 
-## 8. Data Security
+Subscription records are retained as needed to validate and restore purchases, manage subscriptions, resolve disputes, and meet applicable legal obligations. Analytics are retained according to the configured service retention settings and our need to understand and improve the App. Support communications are retained as reasonably necessary to resolve requests and meet applicable legal obligations.
 
-Collider Studio is designed to minimize privacy risks by processing user content locally on the device and avoiding unnecessary data collection.
+You can request access to or deletion of information we or our providers hold on our behalf by emailing us. Because the App has no account system, we may need limited additional information to locate the relevant customer or analytics record and verify the request. We may be unable to associate a generated identifier with your email address alone. Some records may need to be retained where legally required.
 
-While we take reasonable measures to protect user information, no software or electronic storage system can guarantee absolute security.
+Deleting the App or requesting data deletion does not cancel an Apple subscription. You must manage or cancel it through Apple. Apple controls its own transaction records.
 
-## 9. Your Privacy Rights
+## 8. Your Choices and Privacy Rights
 
-Depending on your jurisdiction, you may have certain rights regarding your personal information, including the right to access, correct, or request deletion of that information.
+You can manage Photos permissions in your device's Settings and delete your local projects or exported media separately.
 
-You may revoke application permissions through your device's Settings.
+Depending on your location, you may have rights to access, correct, delete, or receive a copy of personal information, restrict or object to processing, withdraw consent where processing relies on it, or complain to a data protection authority. Contact us to exercise these rights or ask about analytics choices for your version of the App.
 
-If you have submitted personal information through support communications, you may contact us to exercise applicable privacy rights or request deletion of that information.
+Where consent is required for analytics, it must be obtained before that collection begins. Revoking Photos permission does not disable subscription processing or analytics. An emailed deletion request concerns existing records and does not itself prevent future events from being sent by an installed app.
 
-## 10. Changes to This Privacy Policy
+## 9. Children's Privacy
 
-We may update this Privacy Policy from time to time to reflect changes in the App's functionality, privacy practices, or applicable legal requirements.
+Collider Studio is a general-audience creative application and is not specifically directed toward children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information, contact us so we can investigate and take appropriate action.
 
-Any updates will be published on this page with a revised effective date. Where required, we will provide additional notice or obtain consent before introducing new data collection practices.
+## 10. Security
 
-## 11. Contact Us
+We minimize the content sent off your device and take reasonable measures to protect information. No software, network transmission, or storage system can guarantee absolute security.
 
-If you have any questions, concerns, or requests regarding this Privacy Policy or Collider Studio's privacy practices, please contact:
+## 11. Changes to This Policy
 
-**Collider Studio**
+Updates will be published here with a revised effective date. Where required, we will provide additional notice or obtain consent before introducing new collection practices.
 
-Email: colliderstudioapp@gmail.com
+## 12. Contact Us
+
+**Deondre Garcia — Collider Studio**
+
+Email: [colliderstudioapp@gmail.com](mailto:colliderstudioapp@gmail.com)
+
+For troubleshooting and subscription assistance, see [Collider Studio Support](https://deondregarcia.github.io/collider-studio-privacy/support).
