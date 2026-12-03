@@ -1,14 +1,14 @@
 # Privacy Policy for Collider Studio
 
-**Effective Date:** December 2, 2026
+**Effective Date:** December 3, 2026
 
 Collider Studio ("the App") is developed by Deondre Garcia ("we", "us"). This policy explains how information is handled when you use the App or contact support.
 
-This update covers RevenueCat subscription management and basic PostHog analytics planned for the next app version. PostHog collection begins only in versions that include and enable that integration; publishing this policy does not add analytics to older versions.
+This policy covers RevenueCat subscription management and PostHog product analytics and crash diagnostics. PostHog collects data only in versions of the App that include and enable the relevant features.
 
 ## 1. Information We Handle
 
-The App does not require a Collider Studio account. Photo and video editing takes place locally on your device. Subscription services and, in versions that include it, product analytics send limited information to service providers as described below.
+The App does not require a Collider Studio account. Photo and video editing takes place locally on your device. Subscription services and, in versions that include them, product analytics and crash diagnostics send limited information to service providers as described below.
 
 Generated customer and analytics identifiers distinguish an app installation or customer without requiring your name or email. These identifiers and associated records are not necessarily fully anonymous.
 
@@ -36,9 +36,9 @@ The App currently lets RevenueCat generate its customer ID rather than supplying
 
 See [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy-policy) and [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
-## 4. Product Analytics with PostHog
+## 4. Product Analytics and Crash Diagnostics with PostHog
 
-In the upcoming version that introduces analytics, we will use PostHog to understand feature usage and improve the App.
+In versions that enable PostHog, we use it to understand which features people use, diagnose errors and crashes, and improve the App.
 
 Basic analytics may include:
 
@@ -50,7 +50,9 @@ Basic analytics may include:
 
 Analytics describe how features are used, rather than the contents of your photos, videos, or saved compositions. We do not send your media, Photos asset identifiers, project names, or other user-entered content as analytics properties.
 
-The planned integration uses basic product analytics only: no session replay or screen recordings, and no PostHog crash-reporting integration. It is not used for targeted advertising. We will update this policy before introducing materially different collection.
+When automatic crash reporting is enabled, the App can save a crash report on your device and send it to PostHog the next time you open the App. The report may include when the crash happened, the error type and message, a stack trace showing what code was running, app and device details, and the generated analytics and session identifiers. The App may also report limited details about errors it handles without crashing, such as an error code and the operation that failed.
+
+Crash reporting does not capture screenshots, screen recordings, photos, or videos. We do not use PostHog session replay or use analytics or crash reports for targeted advertising.
 
 See [PostHog's Privacy Policy](https://posthog.com/privacy). Data handling also depends on the service settings and agreements applicable to our use of PostHog.
 
@@ -62,7 +64,7 @@ Please avoid sending private media, passwords, payment card details, or unrelate
 
 ## 6. Sharing and Processing Locations
 
-We use Apple for purchases and platform services, RevenueCat for subscriptions, PostHog for the analytics described above, and an email provider for support. These providers process the information needed for their respective services under applicable agreements and policies.
+We use Apple for purchases and platform services, RevenueCat for subscriptions, PostHog for the analytics and crash diagnostics described above, and an email provider for support. These providers process the information needed for their respective services under applicable agreements and policies.
 
 Information processed by providers may be stored or processed outside your country, including in the United States. Where applicable law requires safeguards for international transfers, those safeguards must apply to the processing.
 
@@ -72,7 +74,7 @@ We may also disclose information when legally required or as necessary to addres
 
 Local projects and preferences remain on your device until removed. Deleting the App removes its local app data, but does not delete media saved in Photos, copies in backups, or information already processed by service providers.
 
-Subscription records are retained as needed to validate and restore purchases, manage subscriptions, resolve disputes, and meet applicable legal obligations. Analytics are retained according to the configured service retention settings and our need to understand and improve the App. Support communications are retained as reasonably necessary to resolve requests and meet applicable legal obligations.
+Subscription records are retained as needed to validate and restore purchases, manage subscriptions, resolve disputes, and meet applicable legal obligations. Analytics and crash diagnostics are retained according to the configured service retention settings and our need to understand and improve the App. Support communications are retained as reasonably necessary to resolve requests and meet applicable legal obligations.
 
 You can request access to or deletion of information we or our providers hold on our behalf by emailing us. Because the App has no account system, we may need limited additional information to locate the relevant customer or analytics record and verify the request. We may be unable to associate a generated identifier with your email address alone. Some records may need to be retained where legally required.
 
